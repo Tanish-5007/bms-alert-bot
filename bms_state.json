@@ -1,20 +1,12 @@
 {
   "shows": {
-    "PRHN|259279|20261216|GOLD": {
-      "venue": "Prasads Multiplex: Hyderabad",
-      "time": "05:45 PM",
-      "date": "20261216",
-      "cat": "GOLD",
-      "price": "295.00",
-      "status": "0"
-    },
     "PRHN|259280|20261216|GOLD": {
       "venue": "Prasads Multiplex: Hyderabad",
       "time": "08:50 PM",
       "date": "20261216",
       "cat": "GOLD",
       "price": "295.00",
-      "status": "1"
+      "status": "0"
     },
     "ACAS|40404|20261216|SEMI RECLINERS": {
       "venue": "AAA Cinemas: Ameerpet",
@@ -54,7 +46,7 @@
       "date": "20261216",
       "cat": "EXECUTIVE",
       "price": "295.00",
-      "status": "2"
+      "status": "1"
     },
     "CTNR|17902|20261216|EXECUTIVE": {
       "venue": "Cinepolis: TNR North City, Suchitra, Hyderabad",
@@ -64,19 +56,19 @@
       "price": "295.00",
       "status": "2"
     },
-    "ILKS|14302|20261216|LOUNGER ROWS": {
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "07:25 PM",
-      "date": "20261216",
-      "cat": "LOUNGER ROWS",
-      "price": "354.00",
-      "status": "0"
-    },
     "ILKS|14302|20261216|RECLINER ROWS": {
       "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
       "time": "07:25 PM",
       "date": "20261216",
       "cat": "RECLINER ROWS",
+      "price": "354.00",
+      "status": "0"
+    },
+    "ILKS|14302|20261216|LOUNGER ROWS": {
+      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
+      "time": "07:25 PM",
+      "date": "20261216",
+      "cat": "LOUNGER ROWS",
       "price": "354.00",
       "status": "0"
     },
